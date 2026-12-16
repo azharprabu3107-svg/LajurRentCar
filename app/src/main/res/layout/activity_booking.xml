@@ -1,0 +1,137 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/paper">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="LAJUR  /  PEMESANAN" android:textSize="10sp" android:letterSpacing="0.12"
+            android:textStyle="bold" android:textColor="@color/muted" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="19dp" android:text="Rencanakan
+penyewaan Anda." style="@style/LajurHeadline" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="19dp" app:cardCornerRadius="14dp" app:cardElevation="0dp"
+            app:strokeColor="@color/line" app:strokeWidth="1dp" app:cardBackgroundColor="@color/surface">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="KENDARAAN DIPILIH" android:textSize="9sp" android:letterSpacing="0.13"
+                    android:textStyle="bold" android:textColor="@color/green" />
+                <TextView android:id="@+id/bookingVehicleName" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="5dp"
+                    android:text="Toyota Avanza" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/ink" />
+                <TextView android:id="@+id/bookingVehicleMeta" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                    android:text="B 1284 LJR · 7 kursi" style="@style/LajurBody" />
+                <TextView android:id="@+id/bookingDailyPrice" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginTop="9dp"
+                    android:text="Rp 350.000 / hari" android:textSize="13sp" android:textStyle="bold" android:textColor="@color/ink" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Jadwal penyewaan" style="@style/LajurSectionTitle" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="5dp" android:text="Pilih tanggal pengambilan dan pengembalian kendaraan."
+            style="@style/LajurBody" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:orientation="vertical" android:paddingEnd="6dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="PENGAMBILAN" android:textSize="9sp" android:textStyle="bold"
+                    android:letterSpacing="0.08" android:textColor="@color/muted" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/pickupDate"
+                    style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent"
+                    android:layout_height="52dp" android:layout_marginTop="5dp" android:text="Pilih tanggal"
+                    android:textSize="12sp" android:textColor="@color/ink" app:strokeColor="@color/line" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:orientation="vertical" android:paddingStart="6dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="PENGEMBALIAN" android:textSize="9sp" android:textStyle="bold"
+                    android:letterSpacing="0.08" android:textColor="@color/muted" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/returnDate"
+                    style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent"
+                    android:layout_height="52dp" android:layout_marginTop="5dp" android:text="Pilih tanggal"
+                    android:textSize="12sp" android:textColor="@color/ink" app:strokeColor="@color/line" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:text="Data penyewa" style="@style/LajurSectionTitle" />
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Nama lengkap"
+            app:boxBackgroundMode="outline" app:boxCornerRadiusTopStart="10dp" app:boxCornerRadiusTopEnd="10dp"
+            app:boxCornerRadiusBottomStart="10dp" app:boxCornerRadiusBottomEnd="10dp">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/inputName"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="textPersonName" android:minHeight="52dp" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="9dp" android:hint="Nomor WhatsApp / HP"
+            app:boxBackgroundMode="outline" app:boxCornerRadiusTopStart="10dp" app:boxCornerRadiusTopEnd="10dp"
+            app:boxCornerRadiusBottomStart="10dp" app:boxCornerRadiusBottomEnd="10dp">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/inputPhone"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="phone" android:minHeight="52dp" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="9dp" android:hint="Lokasi pengambilan"
+            app:boxBackgroundMode="outline" app:boxCornerRadiusTopStart="10dp" app:boxCornerRadiusTopEnd="10dp"
+            app:boxCornerRadiusBottomStart="10dp" app:boxCornerRadiusBottomEnd="10dp">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/inputLocation"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="textPostalAddress" android:minHeight="52dp" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/openMap"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content"
+            android:layout_height="42dp" android:layout_gravity="end" android:text="Lihat lokasi di peta"
+            android:textColor="@color/green" />
+
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" app:cardCornerRadius="14dp" app:cardElevation="0dp"
+            app:strokeColor="@color/line" app:strokeWidth="1dp" app:cardBackgroundColor="@color/surface">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Rincian biaya" style="@style/LajurSectionTitle" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="Durasi" style="@style/LajurBody" />
+                    <TextView android:id="@+id/durationValue" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="1 hari" android:textSize="13sp" android:textColor="@color/ink" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="Subtotal" style="@style/LajurBody" />
+                    <TextView android:id="@+id/subtotalValue" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Rp 350.000" android:textSize="13sp" android:textColor="@color/ink" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/discountRow" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:orientation="horizontal" android:visibility="gone">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="Diskon sewa panjang (10%)" style="@style/LajurBody" />
+                    <TextView android:id="@+id/discountValue" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="− Rp 0" android:textSize="13sp" android:textColor="@color/green" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="12dp" android:background="@color/line" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="Total" android:textStyle="bold" android:textSize="14sp" android:textColor="@color/ink" />
+                    <TextView android:id="@+id/totalValue" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Rp 350.000" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/ink" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:text="Pemesanan ini merupakan simulasi transaksi lokal untuk keperluan demonstrasi aplikasi."
+            android:textSize="11sp" android:textColor="@color/muted" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/confirm"
+            android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="15dp"
+            android:text="Konfirmasi pemesanan" android:textColor="@color/ink" android:backgroundTint="@color/marka"
+            app:cornerRadius="10dp" />
+    </LinearLayout>
+</ScrollView>
