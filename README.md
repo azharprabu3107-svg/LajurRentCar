@@ -1,4 +1,4 @@
-# Lajur 2.0 — Aplikasi Sewa Kendaraan
+# Lajur — Aplikasi Sewa Kendaraan
 
 Lajur adalah aplikasi Android studi kasus **E-Business** untuk pencarian kendaraan dan simulasi penyewaan mobil maupun motor.
 
@@ -36,29 +36,9 @@ Aplikasi menggunakan data kendaraan contoh dan database lokal pada perangkat. Ap
 - `RentalTest.kt` — unit test kalkulasi dan validasi.
 - `RentalUiTest.kt` — Espresso test katalog, filter, dan pencarian.
 
-## Menjalankan proyek
-
-1. Buka folder `Lajur` melalui Android Studio.
-2. Pastikan JDK 17 tersedia, lalu sinkronkan Gradle.
-3. Arsip sumber yang Anda unggah sebelumnya hanya menyertakan `gradle-wrapper.properties`, belum menyertakan `gradlew`, `gradlew.bat`, atau `gradle-wrapper.jar`. Jika Android Studio melaporkan wrapper tidak lengkap, buat wrapper Gradle 8.9 dari instalasi Gradle lokal dengan menjalankan `gradle wrapper --gradle-version 8.9` pada folder proyek.
-4. Jalankan aplikasi pada emulator atau perangkat Android.
-5. Buat pesanan dari detail kendaraan. Pesanan tersimpan di database lokal perangkat.
-6. Buka tab **Pesanan** untuk melihat transaksi yang tersimpan.
-
 ## Pengujian
 
 - Unit test: jalankan task `test` atau `testDebugUnitTest`.
 - UI test: jalankan task `connectedAndroidTest` pada emulator/perangkat. Skenario mencakup filter, pencarian, navigasi detail, dan validasi formulir.
 - Instrumented database test: `BookingDatabaseTest` memeriksa insert, bentrok tanggal, dan pembatalan.
 - Gunakan Logcat dengan tag `Lajur` untuk melihat aktivitas filter, keberhasilan insert transaksi, dan error penyimpanan.
-
-Catatan: tes belum diklaim lulus sampai benar-benar dijalankan pada lingkungan Android Studio.
-
-
-## Perbaikan katalog 2.0.1
-
-Pada menu **Semua**, katalog memuat seluruh kendaraan dari `Fleet.all` (mobil dan motor).
-RecyclerView berada di dalam ScrollView dengan tinggi `wrap_content`, sehingga ukuran RecyclerView
-harus mengikuti jumlah item. Karena itu `setHasFixedSize(true)` tidak digunakan. Filter **Semua**
-secara eksplisit mengatur kategori ke `null`, sedangkan filter Mobil dan Motor tetap membatasi
-kategori masing-masing. Unit Test dan UI Test juga ditambahkan untuk memeriksa kondisi ini.
